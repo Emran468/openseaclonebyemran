@@ -8,12 +8,26 @@
     "start": "next start"
   },
   "dependencies": {
-    "next": "16.1.6",
-    "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "@headlessui/react": "^1.7.17",
+    "@heroicons/react": "^2.0.18",
+    "@openzeppelin/contracts": "^5.4.0",
+    "axios": "^1.5.0",
+    "ethers": "^6.7.0",
+    "ipfs-http-client": "^60.0.1",
+    "lucide-react": "^0.575.0",
+    "next": "^14.0.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.4.1",
+    "react-icons": "^5.0.1"
   },
   "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
     "@tailwindcss/postcss": "^4",
+    "chai": "^6.2.2",
+    "ethereum-waffle": "^4.0.10",
+    "hardhat": "^3.1.8",
     "tailwindcss": "^4"
   }
 }
